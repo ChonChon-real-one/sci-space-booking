@@ -50,8 +50,8 @@ abstract class Page implements IPage
         $this->smarty->assign('HtmlTextDirection', $resources->TextDirection);
         $appTitle = Configuration::Instance()->GetKey(ConfigKeys::APP_TITLE);
         $pageTile = $resources->GetString($titleKey);
-        $this->smarty->assign('Title', (empty($appTitle) ? 'LibreBooking' : $appTitle) . (empty($pageTile) ? '' : ' - ' . $pageTile));
-        $this->smarty->assign('AppTitle', (empty($appTitle) ? 'LibreBooking' : $appTitle));
+        $this->smarty->assign('Title', (empty($appTitle) ? 'Sci Space Booking' : $appTitle) . (empty($pageTile) ? '' : ' - ' . $pageTile));
+        $this->smarty->assign('AppTitle', (empty($appTitle) ? 'Sci Space Booking' : $appTitle));
         $companyName = Configuration::Instance()->GetKey(ConfigKeys::COMPANY_NAME);
         $companyUrl = Configuration::Instance()->GetKey(ConfigKeys::COMPANY_URL);
         $this->smarty->assign('CompanyName', (empty($companyName) ? '' : $companyName));
@@ -91,7 +91,7 @@ abstract class Page implements IPage
 
         $this->smarty->assign('cssTheme', (Configuration::Instance()->GetKey(ConfigKeys::CSS_THEME) ?? 'default'));
 
-        $this->smarty->assign('LogoUrl', 'librebooking.png');
+        $this->smarty->assign('LogoUrl', 'SCCU logo.png');
         if (file_exists($this->path . 'img/custom-logo.png')) {
             $this->smarty->assign('LogoUrl', 'custom-logo.png');
         }

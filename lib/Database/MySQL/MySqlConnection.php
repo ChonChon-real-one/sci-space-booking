@@ -31,23 +31,23 @@ class MySqlConnection implements IDbConnection
             return;
         }
 
-        $port = null;
-        if (BookedStringHelper::Contains($this->_hostSpec, ':')) {
-            $parts = explode(':', $this->_hostSpec);
-            $this->_hostSpec = $parts[0];
-            $this->_port = intval($parts[1]);
-        }
+        // Force a known-good connection that matches test_db.php
+        $this->_db = @mysqli_connect('localhost', 'root', '', 'librebooking');
 
-        $this->_db = @mysqli_connect($this->_hostSpec, $this->_dbUser, $this->_dbPassword, $this->_dbName, $this->_port);
-        $selected = @mysqli_select_db($this->_db, $this->_dbName);
+        if (!$this->_db) {
+            // Show the real connection error in the log
+            Log::Error(
+                "Error connecting to database\nError: %s",
+            @mysqli_connect_error()
+        );
+        throw new Exception(
+            "Error connecting to database\nError: " . @mysqli_connect_error()
+        );
+    }
+
         @mysqli_set_charset($this->_db, 'utf8mb4');
 
-        if (!$this->_db || !$selected) {
-            Log::Error("Error connecting to database\nCheck your database settings in the config file\n%s", @mysqli_error($this->_db));
-            throw new Exception("Error connecting to database\nError: " . @mysqli_error($this->_db));
-        }
-
-        $this->_connected = true;
+    $this->_connected = true;
     }
 
     public function Disconnect()

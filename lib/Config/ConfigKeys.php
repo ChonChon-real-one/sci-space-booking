@@ -7,7 +7,7 @@ class ConfigKeys
     public const APP_TITLE = [
         'key' => 'app.title',
         'type' => 'string',
-        'default' => 'LibreBooking',
+        'default' => 'Sci Space Booking',
         'label' => 'App title',
         'description' => 'The title of the application displayed in the header and browser tab',
     ];

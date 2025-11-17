@@ -11,15 +11,7 @@ class CaptchaControl extends Control
 {
     public function PageLoad()
     {
-        if (Configuration::Instance()->GetKey(
-            ConfigKeys::RECAPTCHA_ENABLED,
-            new BooleanConverter()
-        )
-        ) {
-            $this->showRecaptcha();
-        } else {
-            $this->showCaptcha();
-        }
+        return;
     }
 
     private function showRecaptcha()

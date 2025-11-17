@@ -217,10 +217,9 @@ class RegistrationPresenter extends ActionPresenter
 
     private function PopulateTerms()
     {
-        $terms = $this->termsRepository->Load();
-        if ($terms != null && $terms->AppliesToRegistration()) {
-            $this->page->SetTerms($terms);
-        }
+        if (property_exists($this, 'terms')) {
+        $this->terms = null;
+    }
     }
 
     protected function LoadValidators($action)

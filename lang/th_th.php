@@ -68,7 +68,9 @@ class th_th extends en_gb
     protected function _LoadStrings()
     {
         $strings = [];
-
+        
+    
+        $strings['Check'] = 'ตรวจสอบ';
         $strings['FirstName'] = 'ชื่อ';
         $strings['LastName'] = 'นามสกุล';
         $strings['Timezone'] = 'เขตเวลา';
@@ -82,7 +84,7 @@ class th_th extends en_gb
         $strings['Add'] = 'เพิ่ม';
         $strings['Name'] = 'ชื่อ';
         $strings['Yes'] = 'ใช่';
-        $strings['No'] = 'ไม่ใช่';
+        $strings['No'] = 'ไม่';
         $strings['FirstNameRequired'] = 'จำเป็นต้องระบุชื่อ';
         $strings['LastNameRequired'] = 'จำเป็นต้องระบุนามสกุล';
         $strings['PwMustMatch'] = 'การยืนยันรหัสผ่านต้องตรงกับรหัสผ่าน';
@@ -112,17 +114,17 @@ class th_th extends en_gb
         $strings['AllUpcomingReservations'] = 'การจองที่กำลังจะมาถึงทั้งหมด';
         $strings['ShowHide'] = 'แสดง/ซ่อน';
         $strings['Error'] = 'ผิดพลาด';
-        $strings['ReturnToPreviousPage'] = 'กลับไปยังหน้าล่าสุดที่คุณเพิ่งมา';
+        $strings['ReturnToPreviousPage'] = 'ย้อนกลับไปหน้าที่แล้ว';
         $strings['UnknownError'] = 'เกิดข้อผิดพลาดที่ไม่รู้จัก';
-        $strings['InsufficientPermissionsError'] = 'คุณไม่ได้รับอนุญาตให้เข้าถึงทรัพยากรนี้';
-        $strings['MissingReservationResourceError'] = 'ยังไม่ได้เลือกทรัพยากร';
+        $strings['InsufficientPermissionsError'] = 'คุณไม่ได้รับอนุญาตให้เข้าถึง';
+        $strings['MissingReservationResourceError'] = 'ยังไม่ได้ระบุทรัพยากร';
         $strings['MissingReservationScheduleError'] = 'ยังไม่ได้เลือกตารางการจอง';
-        $strings['DoesNotRepeat'] = 'ไม่มีการเกิดขึ้นซ้ำ';
+        $strings['DoesNotRepeat'] = 'ไม่เกิดซ้ำ';
         $strings['Daily'] = 'ทุกวัน';
         $strings['Weekly'] = 'ทุกสัปดาห์';
         $strings['Monthly'] = 'ทุกเดือน';
         $strings['Yearly'] = 'ทุกปี';
-        $strings['RepeatPrompt'] = 'การซ้ำ';
+        $strings['RepeatPrompt'] = 'ทำซ้ำ';
         $strings['hours'] = 'ชั่วโมง';
         $strings['days'] = 'วัน';
         $strings['weeks'] = 'สัปดาห์';

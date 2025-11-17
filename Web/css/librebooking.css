@@ -15,7 +15,7 @@
 }
 
 [data-bs-theme="default"] {
-    --primary: #669999;
+    --primary: #e3b538;
     --primary-hover: #527a7a;
     --primary-disabled: #85adad;
     --text-color-btn: #ffffff;
@@ -697,4 +697,24 @@ span.flatpickr-weekday {
 .flatpickr-months .flatpickr-prev-month,
 .flatpickr-months .flatpickr-next-month {
     fill: var(--text-color-btn) !important;
+}
+
+/* Top Logo Bar */
+div.d-flex.align-items-center.gap-2 {
+    background-color: #ffffff !important;
+}
+
+/* Navigation Bar */
+.navbar {
+    background-color: #fec62a !important;
+}
+
+/* Navbar link colors (Schedule, Help, Log In) */
+.navbar .nav-link {
+    color: #ffffff !important;          /* normal color */
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link:focus {
+    color: #050404 !important;          /* hover color */
 }

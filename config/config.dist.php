@@ -54,7 +54,7 @@ return [
         # Public URL to the Web directory of this instance
         # This is the URL that appears when you are logging in
         #  Leave http: or https: off to auto-detect
-        'script.url' => '',
+        'script.url' => 'http://localhost/app/Web',
 
         # Password to access installation wizard under Web/install/
         # Leave empty to disable the installation wizard
@@ -107,13 +107,13 @@ return [
             'hostspec' => '127.0.0.1',
 
             # Database name
-            'name' => 'librebooking',
+            'name' => 'scilibrary',
 
             # Database username with access to the librebooking database
-            'user' => 'lb_user',
+            'user' => 'root',
 
             # Database password for the user
-            'password' => 'password',
+            'password' => '',
 
         ],
 

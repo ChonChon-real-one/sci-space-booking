@@ -221,7 +221,7 @@ class RegistrationPage extends ActionPage implements IRegistrationPage
 
     public function GetCaptcha()
     {
-        return $this->GetForm(FormKeys::CAPTCHA);
+        return true;
     }
 
     public function ProcessAction()

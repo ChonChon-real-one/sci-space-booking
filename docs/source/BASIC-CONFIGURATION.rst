@@ -90,7 +90,7 @@ Time and Language
   
   .. code-block:: php
   
-     'default.language' => 'en_us',
+     'default.language' => 'th_th',
 
 Database Configuration
 ----------------------

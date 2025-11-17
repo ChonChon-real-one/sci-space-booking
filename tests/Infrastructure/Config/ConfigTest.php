@@ -131,7 +131,7 @@ class ConfigTest extends TestBase
         // Define expected values to check (a representative subset)
         $expectedValues = [
             // Top level settings
-            'app.title' => env('LB_APP_TITLE', 'LibreBooking'),
+            'app.title' => env('LB_APP_TITLE', 'Sci Space Booking'),
             //'default.timezone' => env('LB_DEFAULT_TIMEZONE', 'Europe/London'),
             'default.language' => env('LB_DEFAULT_LANGUAGE', 'en_us'),
             'app.debug' => env('LB_APP_DEBUG', false),  // boolean
